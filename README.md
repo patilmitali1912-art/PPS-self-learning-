@@ -16,3 +16,4 @@ assignment3.c : Multiple Student Records Student Records Handling via loops
 assignment5.c : AI commented version of assignment 3
 HOW TO RUN
 gcc assignment2.c -0 assignment2./assignment2
+
